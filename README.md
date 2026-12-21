@@ -10,8 +10,8 @@ file into `~/.config/omarchy/themes/<theme>/backgrounds/`).
 |-------|------:|-----------------|
 | `tokyo-night` | 11 | Deep navy/indigo nights, neon cyberpunk, city glow |
 | `nord` | 15 | Cold blue-grey, arctic fog, misty forests, snow |
-| `everforest` | 12 | Muted forest greens, woodland, nostalgic nature |
-| `osaka-jade` | 14 | Jade/teal backgrounds, dark green |
+| `everforest` | 11 | Muted forest greens, woodland, nostalgic nature |
+| `osaka-jade` | 15 | Jade/teal backgrounds, dark green |
 | `gruvbox` | 16 | Warm retro reds/oranges/mustard, earthy, industrial |
 | `ristretto` | 6 | Warm coffee-dark, red/pink creatures on black |
 | `kanagawa` | 5 | Japanese ink & woodblock, sakura, sumi-e |
