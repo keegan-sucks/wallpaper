@@ -1,10 +1,8 @@
-# Wallpapers — organized by Omarchy theme
+# Omarchy wallpapers
 
-128 wallpapers sorted into folders matching the built-in [Omarchy](https://omarchy.org)
-themes they best fit, based on each image's dominant palette and mood.
+I grouped 128 wallpapers by the [Omarchy](https://omarchy.org) theme that best matches each image's colors and mood.
 
-To use one, point your theme's `backgrounds/` at the matching folder (or symlink/copy a
-file into `~/.config/omarchy/themes/<theme>/backgrounds/`).
+Copy or symlink a wallpaper into `~/.config/omarchy/themes/<theme>/backgrounds/`. To use a whole set, point the theme's backgrounds directory at the matching folder.
 
 | Theme | Count | Vibe it matches |
 |-------|------:|-----------------|
